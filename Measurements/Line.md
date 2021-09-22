@@ -12,4 +12,4 @@ Line objects will be present in exported OBJ files.
 - `Fit to direction vector`: Constraint that forces the line into the direction of the given vector.
   The accuracy defines how much the constraint is weighted in the optimization.
 
-![Page with line parameters](../Measurements/Line-Example.png)
+![Page with line parameters](Measurements/Line-Example.png)

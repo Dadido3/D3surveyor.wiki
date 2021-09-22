@@ -29,7 +29,7 @@ You can still mix photos that are taken with landscape or portrait orientation a
 - `Distortion center offset`: Offset of the distortion center from the image center (Principal point offset).
   It can be determined by the optimizer, but shouldn't.
 
-![Page with rangefinder parameters and measurements](../Measurements/Camera-Example.png)
+![Page with rangefinder parameters and measurements](Measurements/Camera-Example.png)
 
 ## Tips
 

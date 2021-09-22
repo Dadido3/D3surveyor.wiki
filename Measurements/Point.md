@@ -8,4 +8,4 @@ This is the base for most other objects and measurements.
 - `Position`: The position of the point.
   Lock any direction to prevent the optimizer from optimizing it.
 
-![Page with point parameters](../Measurements/Point-Example.png)
+![Page with point parameters](Measurements/Point-Example.png)

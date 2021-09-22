@@ -11,7 +11,7 @@ All measurements of a rangefinder use the same accuracy setting.
 - `Accuracy`: Accuracy in meters.
   This defines how much the optimizer weights the measurements done by this device.
 
-![Page with rangefinder parameters and measurements](../Measurements/Rangefinder-Example.png)
+![Page with rangefinder parameters and measurements](Measurements/Rangefinder-Example.png)
 
 ## Tips
 
