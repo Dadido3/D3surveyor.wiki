@@ -5,9 +5,9 @@ With enough measurements and constraints, the software can fit the described geo
 
 ## Types of entities, measurements and constraints
 
-- [Point](Measurements/Point.md)
-- [Line](Measurements/Line.md)
-- [Rangefinder](Measurements/Rangefinder.md)
-- [Camera](Measurements/Camera.md)
-- [Camera-Photo](Measurements/Camera-Photo.md)
-- [Tripod](Measurements/Tripod.md)
+- [Point](Point)
+- [Line](Line)
+- [Rangefinder](Rangefinder)
+- [Camera](Camera)
+- [Camera-Photo](Camera-Photo)
+- [Tripod](Tripod)

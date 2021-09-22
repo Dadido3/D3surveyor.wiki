@@ -21,7 +21,7 @@ With one more tripod, the geometry will be fully defined.
   Must not be negative.
   If there are enough measurements, this parameter can easily be determined by the optimizer.
 
-![Page with tripod parameters and measurements](Tripod-Example.png)
+![Page with tripod parameters and measurements](../Measurements/Tripod-Example.png)
 
 ## Tips
 
@@ -38,7 +38,7 @@ With one more tripod, the geometry will be fully defined.
 - $o_s$ describes the shortest distance from the tripod's pivot point (ball head center) to the laser line.
 - $d$ is the actual distance between the point that is being measured, and the pivot point.
 
-![Drawing of the tripod measurement geometry](Tripod-Geometry.svg)
+![Drawing of the tripod measurement geometry](../Measurements/Tripod-Geometry.svg)
 
 ## Alternative measurement method
 

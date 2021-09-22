@@ -18,4 +18,4 @@ They help with geometry reconstruction, and they document where measurement poin
 - To define which point a mapping references to, select a mapping and choose the desired point from the dropdown that appears.
 - To delete a mapping, select one with a single click and use `Unmap point`.
 
-![Page with photo parameters and mappings](Camera-Photo-Example.png)
+![Page with photo parameters and mappings](../Measurements/Camera-Photo-Example.png)
