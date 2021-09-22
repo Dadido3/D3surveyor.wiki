@@ -21,7 +21,7 @@ With one more tripod, the geometry will be fully defined.
   Must not be negative.
   If there are enough measurements, this parameter can easily be determined by the optimizer.
 
-![Page with tripod parameters and measurements](../Measurements/Tripod-Example.png)
+![Page with tripod parameters and measurements](Measurements/Tripod-Example.png)
 
 ## Tips
 
